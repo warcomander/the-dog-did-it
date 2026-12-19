@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""The dog did it.
+"""Caught. It was the dog.
 
 A chubby orange cat sits squarely on a computer keyboard, one paw
-planted on a giant red ENTER key, halo glowing, pointing accusingly
-at the family dog asleep in its bed while the monitor behind glows
-with the gibberish "asdfghjkl" and a torn-paper banner reading
-"THE DOG DID IT". The 1024x1024 picture ships beside this file as
-base64 text (picture.b64) and is written deterministically to
-/output/entry.png, stdlib only. Scene breakdown in SCENE.md.
+planted on a giant red ENTER key, halo glowing, wide innocent eyes
+on the viewer, pointing accusingly at the family dog asleep in its
+bed while the monitor behind glows with typed gibberish. No caption:
+the denial is all in the face, the halo and the pointing paw. The
+1024x1024 picture ships beside this file as base64 text
+(picture.b64) and is written deterministically to /output/entry.png,
+stdlib only. Scene breakdown in SCENE.md.
 """
 import base64
 import os
